@@ -1,0 +1,7 @@
+C:\Users\tanulo\source\repos\RásaNorbert_Dolgozat\1.Feladat\bin\Debug\1.Feladat.exe.config
+C:\Users\tanulo\source\repos\RásaNorbert_Dolgozat\1.Feladat\bin\Debug\1.Feladat.exe
+C:\Users\tanulo\source\repos\RásaNorbert_Dolgozat\1.Feladat\bin\Debug\1.Feladat.pdb
+C:\Users\tanulo\source\repos\RásaNorbert_Dolgozat\1.Feladat\obj\Debug\1.Feladat.csprojAssemblyReference.cache
+C:\Users\tanulo\source\repos\RásaNorbert_Dolgozat\1.Feladat\obj\Debug\1.Feladat.csproj.CoreCompileInputs.cache
+C:\Users\tanulo\source\repos\RásaNorbert_Dolgozat\1.Feladat\obj\Debug\1.Feladat.exe
+C:\Users\tanulo\source\repos\RásaNorbert_Dolgozat\1.Feladat\obj\Debug\1.Feladat.pdb
